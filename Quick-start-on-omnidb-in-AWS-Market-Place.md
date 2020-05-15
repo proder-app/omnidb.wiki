@@ -1,6 +1,4 @@
-## Quick start on omnidb in AWS Market Place
-
-### Launch an instance
+## Launch an instance
 
 When you launch an instance from the market place AMI, make sure to allow HTTP traffic via the security group configuration, following these steps:
 
@@ -13,7 +11,7 @@ When you launch an instance from the market place AMI, make sure to allow HTTP t
 3. Choose type "HTTP" and finish launching:
 ![launch](https://github.com/proder-app/omnidb/blob/master/img/launch-launch.jpg)
 
-### Use omnidb to manage database
+## Use omnidb to manage database
 
 1. Copy the public IP of your running instance:
 ![instance_public_ip](https://github.com/proder-app/omnidb/blob/master/img/instance-public-ip.jpg)
