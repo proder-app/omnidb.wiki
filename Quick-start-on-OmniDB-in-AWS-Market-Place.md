@@ -1,7 +1,7 @@
 OmniDB is a Web based tool for easy database management. 
 
 #### Features:
-* Simply GUI interface for all database operations
+* Simple GUI interface for all database operations
 * No need to learn SQL
 * Support multiple users for collaboration
 * User information securely stored with encryption
