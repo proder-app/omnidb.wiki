@@ -21,11 +21,13 @@ When you launch an instance from the market place AMI, make sure to allow HTTP t
 
 ## Use OmniDB to manage database
 
-1. Copy the public IP of your running instance:
+1. Copy the public IP of your running instance and open http://{instance_public_ip} it in your browser:
 ![instance_public_ip](https://github.com/proder-app/omnidb/blob/master/img/instance-public-ip.jpg)
 
-2. Go to http://{instance_public_ip} via your browser and log in using username "admin" and password "admin:
-![login](https://github.com/proder-app/omnidb/blob/master/img/omnidb-login.jpg)
+2. Copy the instance ID.
+![instance_id](https://github.com/proder-app/omnidb/blob/master/img/instance-id.jpg)
+
+      **Log in using username "root". Password is the instance ID.**
 
 3. Double click "MariaDB" on the left pane, enter database password "%omnidb%" upon prompted:
 ![db_pwd](https://github.com/proder-app/omnidb/blob/master/img/omnidb-connet-db-pwd.jpg)
@@ -33,9 +35,9 @@ When you launch an instance from the market place AMI, make sure to allow HTTP t
 4. Now you are ready to add/remove/manage database tables and edit any data:
 ![edit_data](https://github.com/proder-app/omnidb/blob/master/img/omnidb-edit-data.jpg)
 
-## Change login password
+## Manage users
 
-It's strongly recommended to change your admin password immediately after the first login:
+You can edit "root" password or add new users via the top right user icon:
 
 ![change_login_pwd](https://github.com/proder-app/omnidb/blob/master/img/omnidb-user-pwd.jpg)
 
