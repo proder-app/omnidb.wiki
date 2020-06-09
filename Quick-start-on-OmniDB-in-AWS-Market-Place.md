@@ -27,7 +27,7 @@ When you launch an instance from the market place AMI, make sure to allow HTTP t
 2. Log in to OmniDB with username "root". Password is the EC2 instance ID, which can be found in EC2 console as below:
 ![instance_id](https://github.com/proder-app/omnidb/blob/master/img/instance-id.jpg)
 
-3. Double click "MariaDB" on the left pane, enter database password "root" upon prompted:
+3. Double click "MariaDB" on the left pane, enter EC2 instance ID as the password when prompted:
 ![db_pwd](https://github.com/proder-app/omnidb/blob/master/img/omnidb-connet-db-pwd.jpg)
 
 4. Now you are ready to add/remove/manage database tables and edit any data:
